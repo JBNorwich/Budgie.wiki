@@ -48,7 +48,7 @@ If it has access to your Apple Health data, it will pull your previous seven day
 If it doesn't have Apple Health data, it uses the estimates of your energy consumption generated during first setup.
 
 ## How does Budgie Diet weight its predictions for active calories?
-Without giving a full mathematical explanation [[Nerdy maths bit|(available on request)]], the app removes your _actual_ active calories from its predictions (so you don't get credit for the same exercise twice) and then weights down the remainder based on the time of day - less so in the mornings, more strongly later in the day (as it assumes that later in the day, if you haven't reached your average, you probably won't).
+Without giving a full mathematical explanation [[(available on request)|Nerdy maths explanation]], the app removes your _actual_ active calories from its predictions (so you don't get credit for the same exercise twice) and then weights down the remainder based on the time of day - less so in the mornings, more strongly later in the day (as it assumes that later in the day, if you haven't reached your average, you probably won't).
 
 ## How does Budgie Diet weight its predictions for resting calories?
 It simply uses a straight line from 100% at midnight to 0% midnight the day after, since it's reasonably certain that you won't suddenly stop burning energy totally part-way through the day (hopefully).
