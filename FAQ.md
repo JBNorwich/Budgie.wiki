@@ -6,7 +6,7 @@ But the thing is, every day is different. 2,000 calories might be way too many c
 
 It also doesn't help you figure out how much you can eat at any one time. You might not know exactly what you'll eat for dinner later, so how do you know if you can fit [insert food item here] into your day at midday without leaving no room in your budget for dinner at six?
 
-Budgie Diet helps by getting rid of the calorie _target_ and replacing it with a calorie _budget_ that is based on your real activity and weight loss goals, and that flexes based on your actual day's activity.
+Budgie Diet helps by getting rid of the fixed calorie allowance of regular apps and replacing it with a calorie _budget_ that is based on your real activity and weight loss goals, and that flexes based on your actual day's activity.
 
 ## What is my budget?
 Your budget is the total calories you're expected to burn on a given day, less the deficit you've asked Budgie Diet to help you reach. So if you're aiming for a deficit of 500, and you're expected to burn 2,500 on a given day, the budget is 2,000.
@@ -24,9 +24,11 @@ Think about it in terms of money.
 
 Say you have £100 in your budget to last you a month. Halfway through the month, you'd expect to have spent £50.
 
-You've _actually_ spent £25. So your "can spend now" would be £25. Your "left in budget" would be £75. If you spent the £25, you'd still have £50 left for the other half of the month. If you spent the £75, you'd be "within your budget" but broke for the next two weeks, which doesn't help you much.
+Imagine that by that point, you've _actually_ spent £25. Your "can spend now" would be £25 - what you can allocate to the month up to date, less what you've spent. Your "left in budget" would be £75. If you spent the £25, you'd still have £50 left for the other half of the month. If you spent the £75, you'd be technically "within your budget" but broke for the next two weeks, which doesn't help you much.
 
 The same principle applies here - the app tries to help you ration your budget so you aren't eating (spending) calories (money) you will need later.
+
+(Incidentally, if you want something that actually _does_ work like this for money, the bank Monzo's "Trends" feature works in this way.)
 
 ## Why is my "Can eat now" figure the same as (or very close to) my "Total budget left"
 The app assumes that your budget will get more accurate as the day progresses, and that you'll need to set aside calories less as the day goes on, so your "Can eat now" and "Total budget left" will converge over time. After 8pm, they'll be identical.
@@ -46,7 +48,7 @@ If it has access to your Apple Health data, it will pull your previous seven day
 If it doesn't have Apple Health data, it uses the estimates of your energy consumption generated during first setup.
 
 ## How does Budgie Diet weight its predictions for active calories?
-Without giving a full mathematical explanation (available on request), the app removes your _actual_ active calories from its predictions (so you don't get credit for the same exercise twice) and then weights down the remainder based on the time of day - less so in the mornings, more strongly later in the day (as it assumes that later in the day, if you haven't reached your average, you probably won't).
+Without giving a full mathematical explanation [[Nerdy maths bit|(available on request)]], the app removes your _actual_ active calories from its predictions (so you don't get credit for the same exercise twice) and then weights down the remainder based on the time of day - less so in the mornings, more strongly later in the day (as it assumes that later in the day, if you haven't reached your average, you probably won't).
 
 ## How does Budgie Diet weight its predictions for resting calories?
 It simply uses a straight line from 100% at midnight to 0% midnight the day after, since it's reasonably certain that you won't suddenly stop burning energy totally part-way through the day (hopefully).
