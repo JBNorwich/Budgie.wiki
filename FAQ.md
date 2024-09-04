@@ -70,3 +70,9 @@ That's kind of its thing. It may well not be for you (and that's OK!)
 In short, this is due to the way in which Apple Health reports calorie data. It's annoying, but you can rest assured that the difference is going to be a bit  less than the inherent inaccuracy of your Apple Watch's measurements.
 
 For a longer explanation - to avoid bottlenecking app performance by running multiple queries to HealthKit, the graph page uses a single statistical query for an entire week, whereas the food page pulls the calorie total on a specific day. For some reason, Apple Health returns different results for the same time periods when you do this. I _believe_ it may be to do with rounding, but I genuinely don't know.
+
+# The app itself
+## How does this make money?
+It doesn't and I don't aim for it to! I made it for me and hope other people like it too.
+
+If you like it, I'd appreciate it if you sent me a donation from the "send me a protein bar" link in Settings, but no worries if not - it's free and it will always stay that way.
