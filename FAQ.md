@@ -37,13 +37,13 @@ The app assumes that your budget will get more accurate as the day progresses, a
 You can log food in one of two ways:
 
 * Use Budgie Diet's built-in logging; or 
-* Use an external app like MyFitnessPal or FatSecret that saves calorie data to Apple Health.
+* Use an external app like MyFitnessPal or FatSecret that saves calorie data to Apple Health. I personally recommend [FatSecret](https://www.fatsecret.com), which is ad-free and has a very good food database.
 
-The former is best if you just want to log calories quickly based on available packaging and move on, the latter is best if you want to track other things like macros as well as calories (and no worries if that's the case - I still use FatSecret with Budgie for this reason!)
+The former is best if you just want to log calories quickly based on available packaging and move on, the latter is best if you want to track other things like macros as well as calories, or want to have access to a food database (and no worries if that's the case - I still use FatSecret with Budgie for this reason!)
 
 # Budget setting
 ## How does Budgie Diet know what calories I will burn?
-If it has access to your Apple Health data, it will pull your previous seven days' resting and active calories, and assumes you will do _about_ that average. Because of the inherent uncertainty of your exercise (you will do a different amount less than the average), it weights predicted active calories down over the course of the day.
+If it has access to your Apple Health data, it will pull your previous seven days' resting and active calories, and assumes you will do _about_ that average. Because of the inherent uncertainty of your exercise (you will do a different amount, maybe more or less than the average), it weights predicted active calories down over the course of the day.
 
 If it doesn't have Apple Health data, it uses the estimates of your energy consumption generated during first setup.
 
@@ -56,7 +56,9 @@ It simply uses a straight line from 100% at midnight to 0% midnight the day afte
 ## I think my budget is too generous with its predictions/doesn't predict enough calories!
 The default setting is a balance between giving you too many predicted active calories early in the day and potentially giving you too few later if you exercise in the evening. If this doesn't work for you, you can go to "Change active calorie weighting" in settings and choose one of the other options.
 
-If you do most of your exercise in the evenings, I would suggest you use the "Forgiving" preset, since this only really starts weighting down your predictions after about 6pm. If you do your exercise either in the morning or not at all, "Harsh" may work for you.
+If you do most of your exercise in the evenings, I would suggest you use the "Forgiving" preset, since this only really starts weighting down your predictions after about 6pm. If you do your exercise either in the morning or not at all, "Harsh" may work for you. If you're mostly inactive, it's probably best to turn off active calorie prediction totally.
+
+You can also set these settings per day, which is helpful if you have a fixed schedule where you do more exercise on certain days.
 
 ## I don't like the idea of Budgie Diet predicting my active calories!
 You can turn off prediction of active calories in the "Change active calorie weighting". Doing that means your budget will only take account of your resting calories and your actual active calories burned.
@@ -65,6 +67,15 @@ You can turn off prediction of active calories in the "Change active calorie wei
 That's kind of its thing. It may well not be for you (and that's OK!)
 
 # Common issues
+
+## Why does the app show a message saying that my calorie burn is being estimated?
+Here's a few reasons this can happen and how to solve them!
+
+* **You don't have an Apple Watch** - no Apple Watch means no calorie burn data. There's not really a solution to this other than either accepting the estimates or buying an Apple Watch - sorry!
+* **You do have an Apple Watch, but you've not worn it today** - if you don't wear the watch, it won't send your resting calories to Apple Health. Put the watch on and wait five minutes or so for it to sync.
+* **You didn't grant Budgie Diet access to your Apple Health data** - if you don't, it can't see anything (it gets a total of zero calories burned) so it has to estimate. To fix this, [use the Health app](https://support.apple.com/en-gb/guide/iphone/iph5ede58c3d/ios) to grant Budgie Diet permission to read your dietary energy, resting energy and active calories.
+* **You did grant Health data access, but turned on "Ignore Apple Health data" in Settings** - this setting forces Budgie Diet to rely on its estimates only. Turn the setting off if you don't want that.
+* **It's literally midnight** - you won't have any calorie data yet. Just wait a few minutes 🙂
 
 ## Why does the reported calories out differ on the Food page from the History page?
 In short, this is due to the way in which Apple Health reports calorie data. It's annoying, but you can rest assured that the difference is going to be a bit  less than the inherent inaccuracy of your Apple Watch's measurements.
@@ -76,3 +87,11 @@ For a longer explanation - to avoid bottlenecking app performance by running mul
 It doesn't and I don't aim for it to! I made it for me and hope other people like it too.
 
 If you like it, I'd appreciate it if you sent me a donation from the "send me a protein bar" link in Settings, but no worries if not - it's free and it will always stay that way.
+
+## Do you plan to release this for Android?
+Nope - sorry! I don't have an Android phone or any particular wish to develop for Android.
+
+## Do I *need* an Apple Watch to use Budgie Diet?
+Short answer: yes, kind of.
+
+Long answer: You won't get the best use of the app without some sort of wearable, and an Apple Watch is *definitely* going to work properly. However, in principle, if you have some other wearable device that saves resting calories and active calories to Apple Health, it will work with Budgie.
